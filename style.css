@@ -157,4 +157,9 @@ footer {
     gap: 12px;
     font-size: 12px;
   }
+.logo {
+  font-family: Georgia, serif !important;
+  font-weight: 400 !important;
+  font-size: 32px !important;
+  letter-spacing: 3px !important;
 }
